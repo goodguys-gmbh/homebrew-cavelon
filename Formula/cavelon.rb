@@ -2,28 +2,28 @@
 class Cavelon < Formula
   desc "CLI and MCP server for building Cavelon solutions with a coding agent"
   homepage "https://github.com/goodguys-gmbh/cavelon-dev-kit"
-  version "0.2.22"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.2.22/cavelon-darwin-arm64"
-      sha256 "266f28f06e205af1ec9698e8c9938ff767560294b1793236c1916b679de5e333"
+      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.3.0/cavelon-darwin-arm64"
+      sha256 "3309a1f171bfbecd8283847336cdf116947d4ec49a6b7b1a3dd0f5079515b8d1"
     end
     on_intel do
-      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.2.22/cavelon-darwin-x64"
-      sha256 "eb5ca253ef822700ed94bf35b11fa8a664e85b4fd92c0883a3c8d4cb69f89ad0"
+      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.3.0/cavelon-darwin-x64"
+      sha256 "2423dbc04eb622ccc095494c3372e6a69b8bb590b60fa2a08fc701f10c83468b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.2.22/cavelon-linux-arm64"
-      sha256 "5996bbcba5632542bddb1e4d1802e0d91ab118c9b72ebf028d4d11b5f025fb45"
+      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.3.0/cavelon-linux-arm64"
+      sha256 "74153fc3f3bb7c3647b151f718babc85381d849691712ef4257f5dec7bc11b4f"
     end
     on_intel do
-      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.2.22/cavelon-linux-x64"
-      sha256 "038517d48e73c87c901e480c453bdb27e47a0b228fd67304f971410cf92f7532"
+      url "https://github.com/goodguys-gmbh/cavelon-dev-kit/releases/download/v0.3.0/cavelon-linux-x64"
+      sha256 "ce31716d519051b8e9955b763548847360631fbac6e960dbbbbf68deda630b91"
     end
   end
 
